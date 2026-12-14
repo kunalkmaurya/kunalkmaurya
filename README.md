@@ -9,13 +9,13 @@
  [![discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)][2] 
   [![facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)][3]
 ---
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kunalArya1&label=Profile%20views&color=0e75b6&style=flat" alt="kunalArya1" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=kunalkmaurya&label=Profile%20views&color=0e75b6&style=flat" alt="kunalArya1" /> </p>
 
 ## Hello, I'm Kunal Kumar Arya, a self-taught full stack web developer . My passion for software lies with dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
 
 
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=asyncarya
+[![trophy](https://github-profile-trophy.vercel.app/?username=kunalkmaurya
 )](https://github.com/ryo-ma/github-profile-trophy)
 
 - ⚡ **Web Developer**
@@ -100,10 +100,10 @@
 ---
 
 ### Streak Stats Activity
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=asyncarya&theme=default&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=kunalkmaurya&theme=default&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
 --
 
-[![Kunal github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=asyncarya&theme=gotham)](https://github.com/asyncarya/github-readme-activity-graph)
+[![Kunal github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kunalkmaurya&theme=gotham)](https://github.com/asyncarya/github-readme-activity-graph)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -125,7 +125,7 @@ Thanks for checking it out. Have a good day. ✨
 --
 
 
-[1]: https://www.linkedin.com/in/kunal-kumar-arya/
+[1]: https://www.linkedin.com/in/kunal-kumar-maurya/
 [2]: https://discord.com/invite/zVr7NFd3
 [3]: https://www.facebook.com/asyncarya/
-[4]: https://github.com/asyncarya
+[4]: https://github.com/kunalkmaurya
