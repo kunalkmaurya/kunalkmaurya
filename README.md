@@ -9,7 +9,7 @@
  [![discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)][2] 
   [![facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)][3]
 ---
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kunalkmaurya&label=Profile%20views&color=0e75b6&style=flat" alt="kunalArya1" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=kunalkmaurya&label=Profile%20views&color=0e75b6&style=flat" alt="kunalkmaurya" /> </p>
 
 ## Hello, I'm Kunal Kumar Arya, a self-taught full stack web developer . My passion for software lies with dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
 
@@ -93,9 +93,9 @@
 <br/> 
 
 ---
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kunalArya1&show_icons=true&locale=en&layout=compact"  alt="kunalArya" height="176px" /></p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kunalkmaurya&show_icons=true&locale=en&layout=compact"  alt="kunal Maurya" height="176px" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kunalArya1&show_icons=true&locale=en"   alt="kunalArya1"  height="174px"/></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kunalkmaurya&show_icons=true&locale=en"   alt="Kunal Maurya"  height="174px"/></p>
 
 ---
 
@@ -103,11 +103,11 @@
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=kunalkmaurya&theme=default&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
 --
 
-[![Kunal github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kunalkmaurya&theme=gotham)](https://github.com/asyncarya/github-readme-activity-graph)
+[![Kunal github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kunalkmaurya&theme=gotham)](https://github.com/kunalkmaurya/github-readme-activity-graph)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/kunal-kumar-arya/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Kunal-Arya" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/kunal-kumar-maurya/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Kunal-Arya" height="30" width="40" /></a>
 <a href="" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="" height="30" width="40" /></a>
 <a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="" height="30" width="40" /></a>
 <a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="" height="30" width="40" /></a>
